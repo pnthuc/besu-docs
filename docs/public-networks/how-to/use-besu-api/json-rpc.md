@@ -77,7 +77,7 @@ Besu disables [Authentication](authenticate.md) by default.
 
 ### HTTP
 
-To make RPC requests over HTTP, you can use [`curl`](https://curl.haxx.se/download.html).
+To make RPC requests over HTTP, you can use [`curl`](https://curl.se/download.html).
 
 <Tabs>
 
@@ -143,6 +143,14 @@ curl -X POST --data '[{"jsonrpc":"2.0","id":"1","method":"eth_blockNumber","para
 </TabItem>
 
 </Tabs>
+
+You can verify that an endpoint is reachable and serving the expected network (for example, `"0x1"` for Ethereum Mainnet) by calling `eth_chainId`:
+
+```bash
+curl -X POST --data '{"jsonrpc":"2.0","id":"1","method":"eth_chainId","params":[]}' http://127.0.0.1:8545/ -H "Content-Type: application/json"
+```
+
+If you are comparing hosted or public Ethereum JSON-RPC endpoints instead of running a local node, you can review candidate providers in the [Chain.Love Ethereum API directory](https://eth.chain.love/toolbox/apis) and confirm supported methods, archive state, and rate limits in each provider's documentation.
 
 ### WebSocket
 
