@@ -19,7 +19,7 @@ Sepolia is a permissioned network and you can't run a validator client on it wit
 
 ## 1. Install Besu and Teku
 
-Install [Besu](../get-started/install/binary-distribution.md) and [Teku](https://docs.teku.consensys.net/HowTo/Get-Started/Installation-Options/Install-Binaries/).
+Install [Besu](../get-started/install/binary-distribution.md) and [Teku](https://docs.teku.consensys.com/get-started/install/install-binaries).
 
 Ensure you meet the prerequisites for the installation option you use. For example, you must have Java 25+ if using the Besu and Teku binary distributions.
 
@@ -44,6 +44,8 @@ If you're also running Teku as a validator client, create a test Ethereum addres
 - [Hoodi](https://github.com/eth-clients/hoodi)
 - [Sepolia](https://github.com/eth-clients/sepolia)
 - [Ephemery](https://ephemery-faucet.pk910.de/)
+
+You can also browse Hoodi and Sepolia testnet faucets in the community-maintained [Chain.Love Ethereum faucets directory](https://eth.chain.love/toolbox/faucets) (third-party directory; faucet availability and rate limits vary by provider).
 
 :::note
 
@@ -100,7 +102,7 @@ besu \
 
 </TabItem>
 
-<TabItem value="Ephemery" label="Ephemery" default>
+<TabItem value="Ephemery" label="Ephemery">
 
 ```bash
 besu \
@@ -163,7 +165,7 @@ teku \
 
 </TabItem>
 
-<TabItem value="Ephemery" label="Ephemery" default>
+<TabItem value="Ephemery" label="Ephemery">
 
 ```bash
 teku \
@@ -295,5 +297,5 @@ for your validator to be activated and start proposing blocks.
 
 <!--links-->
 
-[Teku configuration file]: https://docs.teku.consensys.net/HowTo/Configure/Use-Configuration-File/
-[Teku command line options]: https://docs.teku.consensys.net/Reference/CLI/CLI-Syntax/
+[Teku configuration file]: https://docs.teku.consensys.com/how-to/configure/use-config-file
+[Teku command line options]: https://docs.teku.consensys.com/reference/cli
